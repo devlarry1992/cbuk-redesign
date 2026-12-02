@@ -1,0 +1,15 @@
+# working files
+raw/
+orig/
+upscaled/
+thumbs/
+up/
+video/
+cmp.png
+contact.png
+names.txt
+_pages/
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
